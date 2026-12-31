@@ -2,12 +2,6 @@ import java.io.*;
 
 // Synchronized method 
 
-
-// Oru cinema theater-la 10 tickets mattum dhaan irukku. Adhe nerathula 3 users (3 threads) ore samayathula tickets book panna try panranga.
-// • User 1: 4 tickets book panraru.
-// • User 2: 5 tickets book panraru.
-// • User 3: 3 tickets book panraru.
-
 class Ticketcounter{
 int availticket =  10;
 
